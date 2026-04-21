@@ -1,0 +1,77 @@
+<div id="auth-page" class="auth-overlay">
+  <div class="auth-card">
+    <h1 class="logo">GroomGlow</h1>
+    <link rel="stylesheet" href="style.css" />
+
+    <div id="login-container">
+      <p class="auth-subtitle">Welcome back! Sign in to continue</p>
+      <form id="loginForm" class="auth-form">
+        <input type="email" placeholder="Email Address" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit" class="btn-main">Login</button>
+      </form>
+      <p class="auth-footer">
+        New here?
+        <a href="#" id="show-register" class="link-text">Create an Account</a>
+      </p>
+    </div>
+
+    <div id="register-container" class="hidden">
+      <p class="auth-subtitle">Join the GroomGlow community</p>
+      <form id="registerForm" class="auth-form">
+        <input type="text" id="regName" placeholder="Full Name" required />
+        <input
+          type="email"
+          id="regEmail"
+          placeholder="Email Address"
+          required
+        />
+        <input type="tel" id="regPhone" placeholder="Phone Number" required />
+        <input
+          type="password"
+          id="regPass"
+          placeholder="Create Password"
+          required
+        />
+        <button type="submit" class="btn-main">Sign Up</button>
+      </form>
+      <p class="auth-footer">
+        Already have an account?
+        <a href="#" id="show-login" class="link-text">Login instead</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<div id="main-app" class="hidden dark-theme">
+  <nav class="navbar-dark">
+    <div class="container nav-flex">
+      <h1 class="logo-small text-blue-400">GroomGlow</h1>
+      <button id="logoutBtn" class="logout-btn">
+        <i class="fa-solid fa-right-from-bracket mr-2"></i>Logout
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero-dark">
+    <div class="container">
+      <h2 class="text-3xl font-bold mb-4">What are we doing today?</h2>
+      <div class="search-box-dark">
+        <select id="typeFilter">
+          <option value="All">All</option>
+          <option value="Barbershop">Barbers</option>
+          <option value="Saloonist">Salons</option>
+        </select>
+        <input
+          type="text"
+          id="searchBar"
+          placeholder="Search location or name..."
+        />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="shop-grid" class="shop-grid"></div>
+  </main>
+</div>

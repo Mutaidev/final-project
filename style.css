@@ -1,0 +1,97 @@
+:root {
+  --primary-blue: #3b82f6; /* Bright Blue */
+  --deep-black: #0f172a; /* Deep Navy Black */
+  --accent-blue: #1e293b; /* Medium Blue */
+}
+
+/* AUTH PAGE WITH BACKGROUND */
+.auth-overlay {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)),
+    url("https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1920");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+/* DARK THEME HOME PAGE */
+.dark-theme {
+  background-color: var(--deep-black);
+  min-height: 100vh;
+  color: white;
+}
+
+.navbar-dark {
+  background: #000000;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--accent-blue);
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  background: transparent;
+  color: #ef4444; /* Red color for logout */
+  border: 1px solid #ef4444;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.hero-dark {
+  padding: 60px 0;
+  background: linear-gradient(to bottom, #000000, var(--deep-black));
+}
+
+.search-box-dark {
+  background: var(--accent-blue);
+  display: flex;
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 12px;
+  border: 1px solid var(--primary-blue);
+  overflow: hidden;
+}
+
+.search-box-dark select,
+.search-box-dark input {
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 15px;
+  outline: none;
+}
+
+/* SHOP CARDS IN DARK MODE */
+.shop-card {
+  background: var(--accent-blue) !important;
+  border: 1px solid #334155;
+  color: white;
+}
+
+.shop-card h4 {
+  color: white !important;
+}
